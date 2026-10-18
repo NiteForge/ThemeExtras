@@ -2,13 +2,17 @@
 
 [![CI Build](https://github.com/gOOvER/Playnite-ThemeExtras/actions/workflows/build.yml/badge.svg)](https://github.com/gOOvER/Playnite-ThemeExtras/actions/workflows/build.yml)
 [![Release](https://img.shields.io/github/v/release/gOOvER/Playnite-ThemeExtras?include_prereleases&style=flat-square)](https://github.com/gOOvER/Playnite-ThemeExtras/releases)
+[![Website](https://img.shields.io/badge/playnite.goover.dev-Showcase%20%26%20Downloads-ea8024?style=flat-square&logo=googlechrome&logoColor=white)](https://playnite.goover.dev)
 [![Playnite 10+](https://img.shields.io/badge/Playnite-10%2B-blue?style=flat-square)](https://playnite.link)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-orange?style=flat-square&logo=kofi)](https://ko-fi.com/goover)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
 
 **ThemeExtrasNG** (*Next Generation*) is an enhanced, highly stable, and modern fork of the popular [ThemeExtras](https://github.com/felixkmh/ThemeExtras-for-Playnite) extension for [Playnite](https://playnite.link).
 
 It provides themes with powerful custom controls, store/platform banners, interactive star ratings, link favicons, direct two-way property editing, math/visual converters, and context menus.
+
+🌐 **Official Showcase & Direct Downloads**: [https://playnite.goover.dev/](https://playnite.goover.dev/)  
+[GitHub Repository](https://github.com/gOOvER/Playnite-ThemeExtras) | [Issue Tracker](https://github.com/gOOvER/Playnite-ThemeExtras/issues)
 
 ---
 
@@ -441,6 +445,16 @@ dotnet build source/Extras.sln -c Release
 ```
 
 The compiled binaries will be output to `source/bin/Release/net462/`.
+
+---
+
+## ☕ Support & Donate
+
+If you enjoy ThemeExtrasNG and want to support its ongoing development, feel free to support on Ko-fi:
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20gOOvER-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
+
+Direct link: [https://ko-fi.com/goover](https://ko-fi.com/goover)
 
 ---
 
