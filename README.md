@@ -6,13 +6,14 @@
 [![Playnite 10+](https://img.shields.io/badge/Playnite-10%2B-blue?style=flat-square)](https://playnite.link)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://dsc.gg/goover)
 
 **ThemeExtrasNG** (*Next Generation*) is an enhanced, highly stable, and modern fork of the popular [ThemeExtras](https://github.com/felixkmh/ThemeExtras-for-Playnite) extension for [Playnite](https://playnite.link).
 
 It provides themes with powerful custom controls, store/platform banners, interactive star ratings, link favicons, direct two-way property editing, math/visual converters, and context menus.
 
 🌐 **Official Showcase & Direct Downloads**: [https://playnite.goover.dev/](https://playnite.goover.dev/)  
-[GitHub Repository](https://github.com/gOOvER/Playnite-ThemeExtras) | [Issue Tracker](https://github.com/gOOvER/Playnite-ThemeExtras/issues)
+[GitHub Repository](https://github.com/gOOvER/Playnite-ThemeExtras) | [Issue Tracker](https://github.com/gOOvER/Playnite-ThemeExtras/issues) | [Discord](https://dsc.gg/goover)
 
 ---
 
