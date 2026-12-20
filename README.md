@@ -1,8 +1,8 @@
 # ThemeExtrasNG for Playnite
 
-[![CI Build](https://github.com/gOOvER/Playnite-ThemeExtras/actions/workflows/build.yml/badge.svg)](https://github.com/gOOvER/Playnite-ThemeExtras/actions/workflows/build.yml)
-[![Release](https://img.shields.io/github/v/release/gOOvER/Playnite-ThemeExtras?include_prereleases&style=flat-square)](https://github.com/gOOvER/Playnite-ThemeExtras/releases)
-[![Website](https://img.shields.io/badge/playnite.goover.dev-Showcase%20%26%20Downloads-ea8024?style=flat-square&logo=googlechrome&logoColor=white)](https://playnite.goover.dev)
+[![CI Build](https://github.com/NiteForge/ThemeExtras/actions/workflows/build.yml/badge.svg)](https://github.com/NiteForge/ThemeExtras/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/gOOvER/Playnite-ThemeExtras?include_prereleases&style=flat-square)](https://github.com/NiteForge/ThemeExtras/releases)
+[![Website](https://img.shields.io/badge/niteforge.dev-Showcase%20%26%20Downloads-ea8024?style=flat-square&logo=googlechrome&logoColor=white)](https://niteforge.dev)
 [![Playnite 10+](https://img.shields.io/badge/Playnite-10%2B-blue?style=flat-square)](https://playnite.link)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
@@ -12,8 +12,8 @@
 
 It provides themes with powerful custom controls, store/platform banners, interactive star ratings, link favicons, direct two-way property editing, math/visual converters, and context menus.
 
-🌐 **Official Showcase & Direct Downloads**: [https://playnite.goover.dev/](https://playnite.goover.dev/)  
-[GitHub Repository](https://github.com/gOOvER/Playnite-ThemeExtras) | [Issue Tracker](https://github.com/gOOvER/Playnite-ThemeExtras/issues) | [Discord](https://dsc.gg/goover)
+🌐 **Official Showcase & Direct Downloads**: [https://niteforge.dev/](https://niteforge.dev/)  
+[GitHub Repository](https://github.com/NiteForge/ThemeExtras) | [Issue Tracker](https://github.com/NiteForge/ThemeExtras/issues) | [Discord](https://dsc.gg/goover)
 
 ---
 
@@ -423,7 +423,7 @@ Users can supply their own custom banners and icons by placing images directly i
 ## 📥 Installation
 
 ### Method 1: Playnite Extension Package (`.pext`)
-1. Download the latest `ThemeExtrasNG_1.0.0.pext` from [GitHub Releases](https://github.com/gOOvER/Playnite-ThemeExtras/releases).
+1. Download the latest `ThemeExtrasNG_1.0.0.pext` from [GitHub Releases](https://github.com/NiteForge/ThemeExtras/releases).
 2. Double-click the `.pext` file or drag and drop it into Playnite.
 3. Restart Playnite when prompted.
 
